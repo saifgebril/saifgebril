@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-label="Saif Ossama Ibrahim (saifgebril), cybersecurity student at AASTMT on the red team track. Focus: penetration testing, red teaming, Active Directory and network attack paths. Offense: Kerberoasting, BloodHound, Impacket, ARP spoofing and MitM, Scapy, Nmap, Metasploit. Edge: applied cryptography, detection, disk forensics, OT/ICS. Code: Python, Bash, Java, C, SQL. Now: co-leading ARES and an AD pentest.">
+  <title>Saif Ossama Ibrahim · saifgebril</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14110b"/>
+      <stop offset="0.55" stop-color="#0d0c09"/>
+      <stop offset="1" stop-color="#070706"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#1c1912" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono  { font-family: "Consolas", "Courier New", "Liberation Mono", monospace; }
+    .label { font-family: "Consolas", "Courier New", monospace; fill: #a08a5c; font-size: 12px; letter-spacing: 1.5px; }
+    .value { font-family: "Consolas", "Courier New", monospace; fill: #ece4d2; font-size: 14px; }
+    .tiny  { font-family: "Consolas", "Courier New", monospace; fill: #6b604a; font-size: 11px; letter-spacing: 2px; }
+    .term  { font-family: "Consolas", "Courier New", monospace; font-size: 13px; }
+    .show  { animation: appear 0.2s both; }
+    .row   { animation: appear 0.4s both; }
+    @keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes reveal { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+    @keyframes blink  { 50% { opacity: 0; } }
+      </style>
+
+  <rect width="900" height="480" fill="url(#bg)"/>
+  <rect width="900" height="480" fill="url(#grid)" opacity="0.6"/>
+
+  <!-- frame with corner brackets -->
+  <path d="M18 48V18H48 M852 18H882V48 M882 432V462H852 M48 462H18V432" fill="none" stroke="#ffb454" stroke-width="2"/>
+  <text x="856" y="44" class="tiny" text-anchor="end">● LAB ONLINE</text>
+
+  <!-- terminal -->
+  <g>
+    <rect x="40" y="68" width="400" height="360" rx="6" fill="#0f0e0b" stroke="#3a3324"/>
+    <rect x="40" y="68" width="400" height="26" rx="6" fill="#1b1810"/>
+    <rect x="40" y="88" width="400" height="6" fill="#1b1810"/>
+    <text x="56" y="86" class="tiny">saif@kali: ~/engagement</text>
+
+    <text x="58" y="124" class="term" style="animation: reveal 1.0s steps(30, end) 0.3s both"><tspan fill="#ffb454">$ </tspan><tspan fill="#ece4d2">nmap -sV -p 88,389,445 10.10.10.0/24</tspan></text>
+    <text x="58" y="148" class="term" style="animation: appear 0.2s 1.5s both"><tspan fill="#9be37a">[+] </tspan><tspan fill="#8f8570">DC01 .10  kerberos · ldap · smb</tspan></text>
+
+    <text x="58" y="188" class="term" style="animation: reveal 1.0s steps(30, end) 2.0s both"><tspan fill="#ffb454">$ </tspan><tspan fill="#ece4d2">GetUserSPNs.py corp.local/user -request</tspan></text>
+    <text x="58" y="212" class="term" style="animation: appear 0.2s 3.2s both"><tspan fill="#9be37a">[+] </tspan><tspan fill="#8f8570">service account with SPN found</tspan></text>
+    <text x="58" y="236" class="term" style="animation: appear 0.2s 3.6s both"><tspan fill="#9be37a">[+] </tspan><tspan fill="#8f8570">TGS hash -&gt; offline cracking</tspan></text>
+
+    <text x="58" y="276" class="term" style="animation: reveal 0.8s steps(22, end) 4.1s both"><tspan fill="#ffb454">$ </tspan><tspan fill="#ece4d2">bloodhound-python -c All</tspan></text>
+    <text x="58" y="300" class="term" style="animation: appear 0.2s 5.1s both"><tspan fill="#ff7a59">[!] </tspan><tspan fill="#8f8570">attack path mapped to a server</tspan></text>
+
+    <text x="58" y="344" class="term" style="animation: reveal 0.4s steps(8, end) 5.6s both"><tspan fill="#ffb454">$ </tspan><tspan fill="#ece4d2">whoami</tspan></text>
+    <text x="58" y="368" class="term" style="animation: appear 0.2s 6.2s both"><tspan fill="#ffd58a">break in. prove impact. report the fix.</tspan></text>
+    <rect x="368" y="356" width="8" height="15" fill="#ffd58a" style="animation: appear 0.01s 6.6s both, blink 1s steps(1) 6.6s infinite"/>
+  </g>
+
+  <!-- profile -->
+  <g transform="translate(478 0)">
+    <text x="0" y="104" class="mono" fill="#f4ecd8" font-size="31" font-weight="700">Saif Ossama Ibrahim</text>
+    <text x="0" y="130" class="mono" fill="#ffb454" font-size="15">saifgebril · cybersecurity @ AASTMT</text>
+    <line x1="0" y1="146" x2="380" y2="146" stroke="#3a3324"/>
+    <text x="0" y="166" class="tiny">RED TEAM TRACK · OFFENSE FIRST</text>
+
+    <g class="row" style="animation-delay: 0.4s"><text x="0" y="204" class="label">FOCUS</text><text x="92" y="204" class="value">penetration testing · red team</text></g>
+    <g class="row" style="animation-delay: 0.4s"><text x="92" y="224" class="value">AD &amp; network attack paths</text></g>
+    <g class="row" style="animation-delay: 0.9s"><text x="0" y="254" class="label">OFFENSE</text><text x="92" y="254" class="value">Kerberoasting · BloodHound · Impacket</text></g>
+    <g class="row" style="animation-delay: 0.9s"><text x="92" y="274" class="value">Nmap · Metasploit · ARP/MitM · Scapy</text></g>
+    <g class="row" style="animation-delay: 1.4s"><text x="0" y="304" class="label">EDGE</text><text x="92" y="304" class="value">applied crypto · detection</text></g>
+    <g class="row" style="animation-delay: 1.4s"><text x="92" y="324" class="value">disk forensics · OT/ICS</text></g>
+    <g class="row" style="animation-delay: 1.9s"><text x="0" y="354" class="label">CODE</text><text x="92" y="354" class="value">Python · Bash · Java · C · SQL</text></g>
+    <g class="row" style="animation-delay: 2.4s"><text x="0" y="384" class="label">SYSTEMS</text><text x="92" y="384" class="value">Linux · Docker · AD · Microsoft 365</text></g>
+    <g class="row" style="animation-delay: 2.9s"><text x="0" y="414" class="label">NOW</text><text x="92" y="414" class="value" fill="#ffd58a">co-leading ARES · AD pentest</text></g>
+
+    <text x="380" y="446" class="tiny" text-anchor="end">~/saifgebril</text>
+  </g>
+</svg>

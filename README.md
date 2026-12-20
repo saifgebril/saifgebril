@@ -42,4 +42,4 @@ Each project lists the result I measured, not just what it does.
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/saif-gebril-558186304/)
+[LinkedIn](https://www.linkedin.com/in/saif-ossama-558186304/)

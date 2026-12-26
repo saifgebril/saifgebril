@@ -43,6 +43,10 @@ Each project lists the result I measured, not just what it does.
 
 **IT Intern, Ashal Microfinance** (Jul–Aug 2026): Active Directory, Microsoft 365 administration and Intune.
 
+#### Certification
+
+**Sprints x Microsoft Summer Camp, Cybersecurity** (2025, 40 hours): [verify](https://sprints.ai/journeys/learning/ID%20-%20SPR%20-%2054T8NJ/view-certificate-serial)
+
 #### Contact
 
 [Portfolio](https://saifgebril.github.io) · [LinkedIn](https://www.linkedin.com/in/saif-ossama-558186304/)
